@@ -1,0 +1,13 @@
+SHUBHANGAM'S WEBSITE — QUICK START (WINDOWS)
+
+1. Download the ZIP from the conversation.
+2. Open Downloads. Right-click the ZIP and choose Extract All.
+3. Open the extracted computational-observatory folder.
+4. Double-click index.html. The website opens in your browser.
+5. To edit it, install VS Code from https://code.visualstudio.com/
+6. In VS Code choose File > Open Folder and select computational-observatory.
+7. Open index.html, press Ctrl+F to find text, edit it, and press Ctrl+S.
+8. Go back to the browser and press Ctrl+R to see the change.
+
+Do not separate index.html, styles.css and app.js. They must stay together.
+For publishing steps, open README.md.

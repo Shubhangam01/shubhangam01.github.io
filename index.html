@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090e14" />
+  <meta name="description" content="Shubhangam Shukla — mathematics student at IISER Tirupati exploring complex systems, network science, financial time series and nonlinear dynamics." />
+  <title>Shubhangam Shukla — Computational Observatory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Back to top">
+      <span class="wordmark-mark"><i></i><i></i><i></i></span>
+      <span>OBSERVATORY<span class="wordmark-dot">.</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#research">Research</a>
+      <a href="#work">Selected work</a>
+      <a href="#talks">Talks</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="command-hint" id="openCommand" type="button" aria-label="Open command menu"><span>CTRL</span><span>K</span></button>
+      <a class="contact-link" href="#contact">Say hello <span>↗</span></a>
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu" aria-expanded="false" type="button"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-pulse"></span> MATHEMATICS / COMPLEX SYSTEMS / COMPUTATION <span class="eyebrow-number">NO. 001</span></div>
+        <h1>I study<br /><em>complex</em><br /><span class="outline-word">systems.</span></h1>
+        <p class="hero-intro">I'm <strong>Shubhangam Shukla</strong> — a fourth-year integrated BS–MS Mathematics student at IISER Tirupati. I use mathematical and computational tools to explore networks, financial time series and nonlinear dynamics.</p>
+        <div class="hero-cta-row">
+          <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
+          <a class="text-link" href="#research">Research interests <span>↗</span></a>
+        </div>
+        <div class="hero-footnote"><span>QUESTION</span><span class="scroll-line"></span><span>MODEL · ANALYSE · UNDERSTAND</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Animated network visualization">
+        <div class="visual-topline"><span>NETWORK / SIGNAL MAP</span><span class="live-indicator">● GENERATIVE VISUAL</span></div>
+        <canvas id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="visual-crosshair crosshair-a"></div><div class="visual-crosshair crosshair-b"></div>
+        <div class="visual-caption"><span>FIG 01</span><span>Connections reveal structure.</span></div>
+        <div class="orbit-label orbit-label-a">NETWORK / DYNAMIC</div>
+        <div class="orbit-label orbit-label-b">SIGNAL / ANALYSE</div>
+      </div>
+      <div class="hero-index">MATHS <span>·</span> NETWORKS <span>·</span> DYNAMICS</div>
+    </section>
+
+    <section class="intro-strip" aria-label="Guiding idea">
+      <div class="strip-inner"><span class="strip-marker">A GUIDING QUESTION</span><p>Different systems. Shared questions. <em>How do patterns emerge and evolve?</em></p><span class="strip-index">[ MATHS → COMPUTATION ]</span></div>
+    </section>
+
+    <section class="section-shell lab-section" id="lab">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 / INTERACTIVE EXPERIMENT</div><h2>The <em>Sandbox.</em></h2></div>
+        <p class="section-deck">Explore a small synthetic economy. Change the activity and spending rules, run the system, and inspect the patterns produced by individual agents.</p>
+      </div>
+      <div class="lab-frame">
+        <div class="lab-topbar"><div class="lab-title"><span class="window-dots"><i></i><i></i><i></i></span><span>AGENT ECONOMY / TEACHING EXPERIMENT</span></div><div class="lab-status"><span class="status-dot" id="runStatusDot"></span><span id="runStatusText">PAUSED</span><span class="lab-separator">/</span><span id="simTime">T + 0000</span></div></div>
+        <div class="lab-body">
+          <aside class="lab-controls">
+            <div class="panel-label">MODEL PARAMETERS <span>01—03</span></div>
+            <div class="control-group"><div class="control-heading"><label for="agentCount">Population</label><output id="agentCountValue">36 agents</output></div><input id="agentCount" type="range" min="12" max="72" value="36" step="4" /><div class="range-ends"><span>12</span><span>72</span></div></div>
+            <div class="control-group"><div class="control-heading"><label for="activityHeterogeneity">Activity inequality</label><output id="activityValue">55%</output></div><input id="activityHeterogeneity" type="range" min="0" max="100" value="55" /><div class="range-ends"><span>Uniform</span><span>Unequal</span></div></div>
+            <div class="control-group"><div class="control-heading"><label for="spendPropensity">Spending propensity</label><output id="spendValue">24%</output></div><input id="spendPropensity" type="range" min="5" max="65" value="24" /><div class="range-ends"><span>Conservative</span><span>Generous</span></div></div>
+            <div class="control-note"><span class="note-symbol">i</span><p>This is an illustrative toy model included to make agent-based ideas explorable. It is not an empirical estimate or a result from my research.</p></div>
+            <div class="lab-buttons"><button class="button button-primary run-button" id="runButton" type="button"><span class="play-icon">▶</span> Run experiment</button><button class="button button-quiet" id="resetButton" type="button">↺ Reset</button></div>
+            <div class="speed-control"><span>SPEED</span><button class="speed-option active" data-speed="1" type="button">1×</button><button class="speed-option" data-speed="4" type="button">4×</button><button class="speed-option" data-speed="12" type="button">12×</button></div>
+          </aside>
+          <div class="lab-main">
+            <div class="simulation-panel"><div class="panel-topline"><span>01 / TRANSACTION NETWORK</span><span class="panel-live"><i></i> LIVE VIEW</span></div><div class="network-wrap"><canvas id="networkCanvas" aria-label="Simulation network graph"></canvas><div class="network-overlay"><span>TRANSFER FLOW</span><span>NODE SIZE ∝ HOLDINGS</span></div></div><div class="network-legend"><span><i class="legend-node legend-small"></i> Low holdings</span><span><i class="legend-node legend-large"></i> High holdings</span><span><i class="legend-line"></i> Recent transfer</span></div></div>
+            <div class="metrics-grid">
+              <div class="metric-card"><span class="metric-label">TOTAL TRANSFERS</span><strong id="metricTransactions">000</strong><span class="metric-foot">events observed</span></div>
+              <div class="metric-card"><span class="metric-label">BALANCE INEQUALITY</span><strong id="metricGini">0.00</strong><span class="metric-foot">Gini coefficient</span></div>
+              <div class="metric-card"><span class="metric-label">MEAN VELOCITY PROXY</span><strong id="metricVelocity">0.00</strong><span class="metric-foot">outflow / mean balance / time</span></div>
+            </div>
+            <div class="distribution-panel"><div class="panel-topline"><span>02 / AGENT-LEVEL VELOCITY</span><span class="panel-muted">ILLUSTRATIVE DISTRIBUTION</span></div><canvas id="velocityCanvas" aria-label="Bar chart of agent velocity proxy"></canvas><div class="chart-axis"><span>LOWER ACTIVITY</span><span>AGENTS ORDERED BY VELOCITY →</span><span>HIGHER ACTIVITY</span></div></div>
+            <div class="event-panel"><div class="panel-topline"><span>03 / EVENT TRACE</span><span class="panel-muted">MOST RECENT TRANSFERS</span></div><div id="eventLog" class="event-log"><div class="empty-event">Awaiting first transaction<span>Run the experiment to generate activity.</span></div></div></div>
+          </div>
+        </div>
+        <div class="lab-footer"><span>MODEL: RANDOM MATCHING / HETEROGENEOUS ACTIVITY</span><span>SYNTHETIC DATA · NO REAL MONEY</span><span id="seedLabel">SEED: LOCAL</span></div>
+      </div>
+      <p class="lab-explainer"><span class="explainer-mark">↳</span> <strong>How to explore:</strong> Change one parameter at a time. Watch how transfer activity, balances and the displayed velocity proxy respond. The output depends on the assumptions built into this small model.</p>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="section-shell">
+        <div class="section-heading"><div><div class="eyebrow">02 / RESEARCH & PROJECTS</div><h2>Selected <em>work.</em></h2></div><p class="section-deck">Projects across network science, financial time series and nonlinear dynamics. I am interested in how mathematical structure can help us understand evolving real-world systems.</p></div>
+        <div class="project-grid">
+          <article class="project-card project-featured"><div class="project-art art-network"><div class="art-grid"></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-core"></div><span class="art-coordinate">PAPER / 2026</span><span class="art-tag">ACCEPTED · ARXIV</span></div><div class="project-meta"><span>01 — NETWORK SCIENCE / FINANCE</span><span>PUBLICATION</span></div><h3>Time-Dependent Cryptocurrency Interaction Networks</h3><p>Co-authored research constructing time-dependent weighted directed networks from statistically significant Granger-causal relationships between high-frequency cryptocurrency returns. The paper was accepted for publication in the Japan Physical Society Conference Proceedings.</p><a href="https://arxiv.org/abs/2606.25466" class="project-link" target="_blank" rel="noreferrer">Read the paper on arXiv <span>↗</span></a></article>
+          <article class="project-card"><div class="project-art art-placeholder"><span class="placeholder-bracket">[ 02 ]</span><span class="placeholder-title">SPECTRAL<br/>STRUCTURE<span>.</span></span><span class="placeholder-foot">SEMESTER PROJECT / 2026</span></div><div class="project-meta"><span>02 — SPECTRAL ANALYSIS</span><span>SEMESTER PROJECT</span></div><h3>Influence Networks of Cryptocurrencies</h3><p>Spectral analysis of non-Hermitian Granger-causal adjacency matrices of cryptocurrencies. Semester project at IISER Tirupati with Dr. Abhijit Chakraborty (Aug–Nov 2026).</p><a href="#research" class="project-link">Research context <span>↘</span></a></article>
+          <article class="project-card"><div class="project-art art-code"><div class="code-lines"><i>reconstruct</i>(state);<br/>estimate.<i>dynamics</i>();<br/><span>→</span> climate patterns<br/><span class="code-cursor"></span></div><span class="code-side-label">TIME SERIES → DYNAMICS</span></div><div class="project-meta"><span>03 — NONLINEAR DYNAMICS</span><span>SUMMER PROJECT</span></div><h3>Arabian Sea Surface Temperature (1870–2026)</h3><p>Comprehensive nonlinear dynamical analysis involving time-series preprocessing, phase-space reconstruction using Takens' theorem and statistical modelling. May–July 2026.</p><a href="#research" class="project-link">Research context <span>↘</span></a></article>
+        </div>
+        <div class="additional-work"><div class="additional-work-heading"><span>ADDITIONAL COURSE PROJECTS</span><span>2026</span></div><div class="additional-work-grid"><div><strong>Fast Solution Algorithms for Structured Linear Systems</strong><p>Numerical linear algebra course project focused on tree graph matrices.</p></div><div><strong>Machine Learning for Banknote Authentication</strong><p>Comparative study of classification algorithms.</p></div></div></div>
+      </div>
+    </section>
+
+    <section class="research-section section-shell" id="research">
+      <div class="section-heading"><div><div class="eyebrow">03 / QUESTIONS & METHODS</div><h2>Research <em>interests.</em></h2></div><p class="section-deck">I am drawn to systems whose behaviour emerges from many interacting parts, and to mathematical tools that help describe how those systems change over time.</p></div>
+      <div class="research-layout"><div class="research-lead"><div class="research-index">AREAS I AM EXPLORING / 001</div><h3>Finding structure in <em>complex systems.</em></h3><p>My interests span applied mathematics, complex systems, econophysics, graph theory and quantitative finance. My project experience has brought these interests into contact with cryptocurrency networks, financial time series and nonlinear climate dynamics.</p><div class="topic-tags"><span>COMPLEX SYSTEMS</span><span>NETWORK SCIENCE</span><span>ECONOPHYSICS</span><span>QUANTITATIVE FINANCE</span><span>TIME SERIES</span><span>NONLINEAR DYNAMICS</span></div></div><div class="research-aside"><div class="aside-item"><span class="aside-number">01</span><div><strong>Networks & influence</strong><p>Directed weighted networks, Granger-causal relationships and spectral analysis.</p></div><span class="aside-arrow">↗</span></div><div class="aside-item"><span class="aside-number">02</span><div><strong>Time series & dynamics</strong><p>Financial time-series analysis, phase-space reconstruction and statistical modelling.</p></div><span class="aside-arrow">↗</span></div><div class="aside-item"><span class="aside-number">03</span><div><strong>Computational methods</strong><p>Python-based data analysis, numerical linear algebra and machine-learning coursework.</p></div><span class="aside-arrow">↗</span></div></div></div>
+    </section>
+    <section class="talks-section section-shell" id="talks">
+      <div class="section-heading"><div><div class="eyebrow">04 / SHARING THE WORK</div><h2>Talks & <em>presentations.</em></h2></div><p class="section-deck">Research is also a conversation: presenting work, receiving questions and learning from other people working on related problems.</p></div>
+      <div class="talks-grid">
+        <article class="talk-card"><span class="talk-date">31 OCT 2026 · IISER TIRUPATI</span><h3>Influence Dynamics in Cryptocurrency Networks</h3><p>Research talk on ongoing work at Physics Day 2026.</p><span class="talk-type">RESEARCH TALK</span></article>
+        <article class="talk-card"><span class="talk-date">7–10 JUL 2026 · IISER THIRUVANANTHAPURAM</span><h3>Conference on Nonlinear Systems and Dynamics</h3><p>Poster presentation at CNSD-2026.</p><span class="talk-type">POSTER PRESENTATION</span></article>
+        <article class="talk-card"><span class="talk-date">3–5 DEC 2025 · IIT BOMBAY</span><h3>Blockchain Kaigi 2025</h3><p>Oral presentation of research on cryptocurrency interaction networks.</p><span class="talk-type">ORAL TALK</span></article>
+      </div>
+    </section>
+
+
+    <section class="about-section" id="about"><div class="section-shell about-layout"><div class="about-heading"><div class="eyebrow">05 / THE PERSON BEHIND THE WORK</div><h2>Mathematics as a way to <em>look closer.</em></h2><div class="about-coordinate">EDUCATION / TOOLS / CURIOSITY</div></div><div class="about-copy"><p class="about-statement">I am a mathematics student interested in using computation to study patterns that are difficult to see directly.</p><p>I am pursuing an integrated BS–MS in Mathematics at the Indian Institute of Science Education and Research (IISER) Tirupati. Alongside research projects, I enjoy learning across disciplines and communicating ideas through writing and presentations.</p><div class="about-facts"><div><span>EDUCATION</span><strong>Integrated BS–MS Mathematics · IISER Tirupati</strong></div><div><span>PROGRAMMING</span><strong>Python · NumPy · Pandas · Statsmodels</strong></div><div><span>DATA & METHODS</span><strong>Preprocessing · Time-series analysis · Statistical modelling</strong></div><div><span>ACADEMIC WRITING</span><strong>Literature reviews · Research papers · Project reports</strong></div></div><div class="recognition-block"><div class="additional-work-heading"><span>RECOGNITION & ACTIVITIES</span><span>SELECTED</span></div><ul><li><strong>National Scholarship Portal (NSP) Scholar</strong><span>Dec 2023–present</span></li><li><strong>Institute Winner & Representative, Smart India Hackathon</strong><span>2026</span></li><li><strong>Institute Winner, Hindi Poetry Writing Competition</strong><span>2025 & 2026</span></li><li><strong>Core Member, The Maths Club and Pacodeah (Tech Club)</strong><span>IISER Tirupati</span></li></ul></div></div></div></section>
+
+    <section class="contact-section section-shell" id="contact"><div class="eyebrow">06 / OPEN CHANNEL</div><h2>Let's discuss<br /><em>good questions.</em></h2><p>For research conversations, academic collaborations or interesting problems worth exploring, feel free to get in touch.</p><a class="contact-email" href="mailto:shubhangam_20231158@students.iisertirupati.ac.in">shubhangam_20231158@students.iisertirupati.ac.in <span>↗</span></a><div class="social-links"><a href="https://github.com/Shubhangam01" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://arxiv.org/abs/2606.25466" target="_blank" rel="noreferrer">ARXIV PAPER ↗</a></div><p class="privacy-note">This site is public. Only publish contact details you are comfortable sharing openly.</p></section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark" href="#top"><span class="wordmark-mark"><i></i><i></i><i></i></span><span>OBSERVATORY<span class="wordmark-dot">.</span></span></a><span>MATHEMATICS · NETWORKS · DYNAMICS</span><span>© <span id="currentYear"></span> SHUBHANGAM SHUKLA</span></footer>
+
+  <div class="command-overlay" id="commandOverlay" aria-hidden="true"><div class="command-box" role="dialog" aria-modal="true" aria-label="Site command menu"><div class="command-input-row"><span>⌕</span><input id="commandInput" type="text" placeholder="Where would you like to go?" autocomplete="off"/><kbd>ESC</kbd></div><div class="command-list" id="commandList"><button data-target="#research"><span>01</span> Research interests <kbd>↵</kbd></button><button data-target="#work"><span>02</span> Selected work <kbd>↵</kbd></button><button data-target="#lab"><span>03</span> Open the sandbox <kbd>↵</kbd></button><button data-target="#talks"><span>04</span> Talks & presentations <kbd>↵</kbd></button><button data-target="#about"><span>05</span> About me <kbd>↵</kbd></button><button data-target="#contact"><span>06</span> Contact <kbd>↵</kbd></button></div><div class="command-footer"><span>OBSERVER / NAVIGATION</span><span>↑ ↓ TO NAVIGATE · ENTER TO OPEN</span></div></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
