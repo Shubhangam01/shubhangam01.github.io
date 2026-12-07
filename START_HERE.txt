@@ -1,13 +1,12 @@
-SHUBHANGAM'S WEBSITE — QUICK START (WINDOWS)
+SHUBHANGAM SHUKLA — WEBSITE REDESIGN
 
-1. Download the ZIP from the conversation.
-2. Open Downloads. Right-click the ZIP and choose Extract All.
-3. Open the extracted computational-observatory folder.
-4. Double-click index.html. The website opens in your browser.
-5. To edit it, install VS Code from https://code.visualstudio.com/
-6. In VS Code choose File > Open Folder and select computational-observatory.
-7. Open index.html, press Ctrl+F to find text, edit it, and press Ctrl+S.
-8. Go back to the browser and press Ctrl+R to see the change.
+1. Extract the ZIP file.
+2. Open index.html in a browser to preview the website.
+3. To update GitHub Pages, follow UPDATE_ON_GITHUB.md carefully.
+4. Upload index.html, styles.css and app.js to the repository root.
+5. Upload assets/profile-photo.jpg into the repository's assets folder.
+6. Commit to main, wait for the Pages deployment green check, then hard-refresh the website.
 
-Do not separate index.html, styles.css and app.js. They must stay together.
-For publishing steps, open README.md.
+Do not upload the ZIP file itself or put the files inside an extra folder.
+The photograph is included in assets/profile-photo.jpg.
+Private project reports are not included. Their request links lead to the contact section.
