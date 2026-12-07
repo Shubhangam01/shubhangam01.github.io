@@ -1,75 +1,84 @@
-# Shubhangam Shukla — Computational Observatory
+# Shubhangam Shukla — Personal Website
 
-This is a personal website starter customised using the information in Shubhangam's CV. It is built with plain HTML, CSS and JavaScript. **You do not need to install Node.js, React, or any programming framework to open or publish it.**
+A dark, editorial personal academic website with restrained yellow and green accents. Built with plain HTML, CSS and JavaScript, so it can be opened and published without installing a framework.
 
-## 1. Open the website on your computer (no coding required)
+## Files
 
-1. Download `computational-observatory.zip` from the ChatGPT conversation.
-2. In Windows, open your **Downloads** folder.
-3. Right-click the ZIP file and choose **Extract All...**. Click **Extract**.
-4. Open the extracted `computational-observatory` folder.
-5. Double-click `index.html`. It should open in Edge, Chrome or another browser.
-6. Click the navigation links and try the interactive Sandbox. The website is running locally on your computer; other people cannot see it yet.
+- `index.html` — all text, sections, project details, CV links and figure captions.
+- `styles.css` — responsive layout, colours, typography and visual effects.
+- `app.js` — scroll reveals, active navigation, mobile menu and quick navigation.
+- `assets/Shubhangam_Shukla_General_CV.pdf` — public general CV copy. The referee section has been removed from this website copy.
+- `assets/profile-photo.jpg` — add your portrait here (not included yet).
 
-Keep `index.html`, `styles.css` and `app.js` together in the same folder. The website needs all three files.
+## Open locally
 
-## 2. Make changes safely
+1. Extract the ZIP archive.
+2. Open the `computational-observatory` folder.
+3. Double-click `index.html` to open the website in Edge or Chrome.
 
-The easiest editor for a beginner is Visual Studio Code (VS Code): https://code.visualstudio.com/
+For a local server, open Command Prompt in this folder and run:
 
-1. Install VS Code using its official website.
-2. Open VS Code.
-3. Choose **File → Open Folder...**.
-4. Select the extracted `computational-observatory` folder (the folder containing `index.html`).
-5. In the left sidebar, click `index.html`.
-6. Press **Ctrl + F** and search for the text you want to change. For example, search for `fourth-year integrated` or a project title.
-7. Change only the words between the HTML tags. Do not delete the `<` or `>` symbols around the tags.
-8. Press **Ctrl + S** to save.
-9. Return to the browser and press **Ctrl + R** to refresh the page.
+```bash
+python -m http.server 8000
+```
 
-Begin by editing text in `index.html`. Avoid editing `styles.css` (the visual design) or `app.js` (the interactive behaviour) until you are comfortable. Before a big edit, make a copy of the whole folder as a backup.
+Then visit `http://localhost:8000`.
 
-## 3. Where the website content lives
+## Add your portrait
 
-- `index.html` — the words, project descriptions, sections and links.
-- `styles.css` — colours, typography, spacing, layout and mobile styling.
-- `app.js` — animated network, interactive sandbox, charts, command palette and mobile menu.
-- `README.md` — this guide.
+1. Choose a clear, professional portrait photograph.
+2. Make a copy and name the copy exactly `profile-photo.jpg`.
+3. Put it inside the `assets` folder, next to `Shubhangam_Shukla_General_CV.pdf`.
+4. Refresh the website. The photo will replace the initials placeholder automatically.
 
-## 4. Publish it free using GitHub Pages
+A vertical portrait works best. Use a photograph you are comfortable making public.
 
-Your CV lists the GitHub profile `github.com/Shubhangam01`. GitHub Pages can host a simple HTML/CSS/JavaScript website. Its official quickstart is: https://docs.github.com/en/pages/quickstart
+## Update your website on GitHub Pages
 
-Before publishing, remember that a GitHub Pages website is public. The original CV contains referee contact details; **do not upload that original PDF to the public website repository**. The website currently includes your institutional email and GitHub profile because they appear in the CV. Remove the email from `index.html` if you do not want it publicly visible.
+1. Open your local `computational-observatory` folder.
+2. Go to the GitHub repository `Shubhangam01/shubhangam01.github.io`.
+3. Choose **Add file → Upload files**.
+4. Upload the updated `index.html`, `styles.css`, and `app.js` files, and upload the entire `assets` folder with its contents. If GitHub does not accept a folder drag-and-drop, open `assets` locally and upload the files in it after creating an `assets` folder in the repository using **Add file → Create new file** and naming the file `assets/.gitkeep`.
+5. Commit the changes directly to `main`.
+6. Refresh `https://shubhangam01.github.io` after GitHub Pages finishes deploying.
 
-1. Sign in to https://github.com/.
-2. Click the **+** menu near the top-right and choose **New repository**.
-3. Name the repository exactly `shubhangam01.github.io` (all lowercase).
-4. Choose **Public**, turn on **Add a README file**, then click **Create repository**.
-5. In your new repository, choose **Add file → Upload files**.
-6. Open the local `computational-observatory` folder on your computer. Drag `index.html`, `styles.css` and `app.js` into the GitHub upload area. You can also upload `README.md` if you wish.
-7. Scroll down and click **Commit changes**.
-8. In the repository, open **Settings** and then **Pages** in the left sidebar.
-9. Under **Build and deployment**, set the source to **Deploy from a branch**.
-10. Choose branch **main** and folder **/(root)**, then click **Save**.
-11. After GitHub finishes publishing, visit `https://shubhangam01.github.io`. The first publication can take several minutes.
+Do not delete the repository's existing Pages settings. They are already configured to deploy from `main / (root)`.
 
-When you make later changes, edit the files on your computer, save them, then upload the changed files to the same repository and commit the changes. GitHub Pages will publish the update.
+## Project reports that are not for open publication
 
-## 5. Important accuracy notes
+The project reports are not bundled with this site. The research-experience entries have **Request project report** email links instead. This avoids making unpublished or restricted reports publicly downloadable by accident. Later, if you decide to share a specific report, you can provide a link to a permission-controlled Drive/OneDrive file and the corresponding card can be updated. A GitHub Pages file is public to anyone who visits the site.
 
-- The site describes projects and academic activities listed in the supplied CV.
-- The cryptocurrency interaction-network paper links to https://arxiv.org/abs/2606.25466.
-- The agent-economy Sandbox is an illustrative toy model included with this website. It is **not** an empirical MicroVelocity estimate, a result from the cited paper, or a claim about completed research.
-- No referee email addresses or reference details from the CV are included.
-- A LinkedIn link and a downloadable CV link are not included because the supplied CV did not provide a LinkedIn URL and the original CV includes referee contact information.
+## Research paper figures
 
-## 6. If something goes wrong
+Figures 3, 4 and 5 are displayed from the paper's arXiv HTML page:
 
-- **The page looks unstyled:** make sure `styles.css` is in the same folder as `index.html`.
-- **The animations or Sandbox do not work:** make sure `app.js` is in the same folder as `index.html`.
-- **You see code instead of a website:** right-click `index.html`, choose **Open with**, and select Edge or Chrome.
-- **The changes do not appear:** save in VS Code (Ctrl + S), then refresh the browser (Ctrl + R).
-- **The published site shows a 404:** check that the repository name is `shubhangam01.github.io`, that `index.html` is at the repository root, and that Pages is set to `main` and `/(root)`.
+- https://arxiv.org/html/2606.25466v3/Fig3.png
+- https://arxiv.org/html/2606.25466v3/Fig4.png
+- https://arxiv.org/html/2606.25466v3/Fig5.png
 
-You can safely experiment: keep one untouched backup copy of the folder so you can restore the original files at any time.
+The paper page lists a CC BY 4.0 licence. The website attributes the figures to the paper and links back to the source. These images are remotely hosted by arXiv; the captions remain visible if the source image cannot load.
+
+## CVs
+
+- General CV: a public copy of the supplied PDF with the referee section removed.
+- Europass CV: not supplied yet, so the website shows a clearly labelled placeholder rather than a broken link. Add the final PDF to `assets/` and update its link in `index.html` when ready.
+
+## Project reports and presentations
+
+The CV lists reports, certificates and a poster, but those files were not included with the materials supplied for this update. Do not add any file until you are comfortable sharing it publicly or have configured access permissions outside GitHub Pages.
+
+## Personal details to update later
+
+- Replace the portrait placeholder with `assets/profile-photo.jpg`.
+- Add any additional hobbies you would like to mention.
+- Add the Europass CV PDF when ready.
+- Add direct report links only after deciding who should be able to access them.
+- Add poster/certificate links when you provide those files.
+- Expand the future `Ideas & possible collaborations` section when you want to publish research directions.
+
+## Important accuracy notes
+
+- The research paper section says **accepted for publication (2026)**, matching the supplied CV.
+- The three figures are from arXiv:2606.25466v3 and have individual figure numbers/captions.
+- The CV footer contains the GitHub profile and institutional email; referee information has been removed from the public copy.
+- The website does not claim that the project reports are publicly available.

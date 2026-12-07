@@ -3,129 +3,361 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#090e14" />
-  <meta name="description" content="Shubhangam Shukla — mathematics student at IISER Tirupati exploring complex systems, network science, financial time series and nonlinear dynamics." />
-  <title>Shubhangam Shukla — Computational Observatory</title>
+  <meta name="theme-color" content="#0b0e0b" />
+  <meta name="description" content="Shubhangam Shukla — fourth-year integrated BS–MS Mathematics student at IISER Tirupati. Academic profile, research experience, presentations and interests." />
+  <meta property="og:title" content="Shubhangam Shukla — Personal Website" />
+  <meta property="og:description" content="A personal academic and research portfolio." />
+  <title>Shubhangam Shukla — Personal Website</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="Back to top">
-      <span class="wordmark-mark"><i></i><i></i><i></i></span>
-      <span>OBSERVATORY<span class="wordmark-dot">.</span></span>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Shubhangam Shukla, back to top">
+      <span class="brand-symbol"><i></i><i></i><i></i></span>
+      <span>SHUBHANGAM<span class="brand-period">.</span></span>
     </a>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#research">Research</a>
-      <a href="#work">Selected work</a>
-      <a href="#talks">Talks</a>
-      <a href="#about">About</a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#education">Education</a>
+      <a href="#experience">Research</a>
+      <a href="#paper">Paper</a>
+      <a href="#interests">Interests</a>
+      <a href="#full-profile">Full CV</a>
+      <a href="#contact">Contact</a>
     </nav>
     <div class="header-actions">
-      <button class="command-hint" id="openCommand" type="button" aria-label="Open command menu"><span>CTRL</span><span>K</span></button>
-      <a class="contact-link" href="#contact">Say hello <span>↗</span></a>
-      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu" aria-expanded="false" type="button"><span></span><span></span></button>
+      <button class="command-hint" id="openCommand" type="button" aria-label="Open quick navigation">⌘ K</button>
+      <a class="header-cta" href="#contact">Get in touch <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero section-shell">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-pulse"></span> MATHEMATICS / COMPLEX SYSTEMS / COMPUTATION <span class="eyebrow-number">NO. 001</span></div>
-        <h1>I study<br /><em>complex</em><br /><span class="outline-word">systems.</span></h1>
-        <p class="hero-intro">I'm <strong>Shubhangam Shukla</strong> — a fourth-year integrated BS–MS Mathematics student at IISER Tirupati. I use mathematical and computational tools to explore networks, financial time series and nonlinear dynamics.</p>
-        <div class="hero-cta-row">
-          <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
-          <a class="text-link" href="#research">Research interests <span>↗</span></a>
+  <main id="main">
+    <!-- HERO: personal introduction comes before research topics. -->
+    <section class="hero page-shell" aria-labelledby="hero-title">
+      <div class="hero-photo-wrap reveal">
+        <div class="photo-frame">
+          <img id="profilePhoto" src="assets/profile-photo.jpg" alt="Portrait of Shubhangam Shukla" />
+
+          <div class="photo-corner corner-tl"></div><div class="photo-corner corner-br"></div>
         </div>
-        <div class="hero-footnote"><span>QUESTION</span><span class="scroll-line"></span><span>MODEL · ANALYSE · UNDERSTAND</span></div>
+        <div class="photo-caption"><span class="caption-dot"></span> IISER TIRUPATI · INDIA</div>
+        <div class="photo-index">PERSONAL PROFILE / 001</div>
       </div>
-      <div class="hero-visual" aria-label="Animated network visualization">
-        <div class="visual-topline"><span>NETWORK / SIGNAL MAP</span><span class="live-indicator">● GENERATIVE VISUAL</span></div>
-        <canvas id="heroCanvas" aria-hidden="true"></canvas>
-        <div class="visual-crosshair crosshair-a"></div><div class="visual-crosshair crosshair-b"></div>
-        <div class="visual-caption"><span>FIG 01</span><span>Connections reveal structure.</span></div>
-        <div class="orbit-label orbit-label-a">NETWORK / DYNAMIC</div>
-        <div class="orbit-label orbit-label-b">SIGNAL / ANALYSE</div>
+
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> ACADEMIC PROFILE <span class="eyebrow-count">01 — 09</span></div>
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 id="hero-title">Shubhangam<br /><em>Shukla.</em></h1>
+        <p class="hero-role">Fourth-year Integrated BS–MS Mathematics student<br /><span>Indian Institute of Science Education and Research (IISER), Tirupati</span></p>
+        <p class="hero-intro">I am a mathematics student interested in understanding how complex real-world systems behave. My academic journey has brought me into contact with mathematical modelling, data analysis and computational methods across several fields. I enjoy exploring ideas carefully, learning across disciplines and turning questions into structured investigations.</p>
+        <div class="hero-facts">
+          <div><span class="fact-label">CURRENTLY</span><strong>BS–MS Mathematics</strong></div>
+          <div><span class="fact-label">BASED AT</span><strong>IISER Tirupati, India</strong></div>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#education">Explore my profile <span>↓</span></a>
+          <a class="button button-quiet" href="#full-profile">View full academic profile <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-star">✳</span> Mathematics, curiosity and the pleasure of learning across boundaries.</div>
       </div>
-      <div class="hero-index">MATHS <span>·</span> NETWORKS <span>·</span> DYNAMICS</div>
+      <div class="hero-watermark" aria-hidden="true">SS</div>
     </section>
 
-    <section class="intro-strip" aria-label="Guiding idea">
-      <div class="strip-inner"><span class="strip-marker">A GUIDING QUESTION</span><p>Different systems. Shared questions. <em>How do patterns emerge and evolve?</em></p><span class="strip-index">[ MATHS → COMPUTATION ]</span></div>
+    <div class="ticker" aria-label="Profile themes">
+      <div class="ticker-track">
+        <span>MATHEMATICS</span><i>✳</i><span>COMPLEX SYSTEMS</span><i>✳</i><span>COMPUTATION</span><i>✳</i><span>RESEARCH</span><i>✳</i><span>MATHEMATICS</span><i>✳</i><span>COMPLEX SYSTEMS</span><i>✳</i><span>COMPUTATION</span><i>✳</i><span>RESEARCH</span><i>✳</i>
+      </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <section class="section page-shell" id="education" aria-labelledby="education-title">
+      <div class="section-heading reveal">
+        <div><p class="section-kicker">01 / THE ACADEMIC JOURNEY</p><h2 id="education-title">Education<span class="accent-dot">.</span></h2></div>
+        <p class="section-lead">The institutions and learning experiences that have shaped my academic path so far.</p>
+      </div>
+      <div class="education-feature reveal">
+        <div class="education-years"><span>2023</span><span class="years-line"></span><span>Present</span></div>
+        <div class="education-main">
+          <span class="mini-label">CURRENT PROGRAMME</span>
+          <h3>Integrated BS–MS in Mathematics</h3>
+          <p class="institution">Indian Institute of Science Education and Research (IISER), Tirupati</p>
+          <p class="education-description">A broad mathematical education alongside interdisciplinary coursework and project work in complex systems, network science, probability, statistics and mathematical methods.</p>
+        </div>
+        <div class="education-mark">01</div>
+      </div>
+      <div class="earlier-education reveal">
+        <article class="education-small"><span class="small-year">2020 — 2022</span><h3>Class XII</h3><p>Academic Global School</p><span class="location-tag">Gorakhpur</span></article>
+        <article class="education-small"><span class="small-year">2019 — 2020</span><h3>Class X</h3><p>Aatmdeep Vidyalaya</p><span class="location-tag">Gorakhpur</span></article>
+      </div>
     </section>
 
-    <section class="section-shell lab-section" id="lab">
-      <div class="section-heading">
-        <div><div class="eyebrow">01 / INTERACTIVE EXPERIMENT</div><h2>The <em>Sandbox.</em></h2></div>
-        <p class="section-deck">Explore a small synthetic economy. Change the activity and spending rules, run the system, and inspect the patterns produced by individual agents.</p>
-      </div>
-      <div class="lab-frame">
-        <div class="lab-topbar"><div class="lab-title"><span class="window-dots"><i></i><i></i><i></i></span><span>AGENT ECONOMY / TEACHING EXPERIMENT</span></div><div class="lab-status"><span class="status-dot" id="runStatusDot"></span><span id="runStatusText">PAUSED</span><span class="lab-separator">/</span><span id="simTime">T + 0000</span></div></div>
-        <div class="lab-body">
-          <aside class="lab-controls">
-            <div class="panel-label">MODEL PARAMETERS <span>01—03</span></div>
-            <div class="control-group"><div class="control-heading"><label for="agentCount">Population</label><output id="agentCountValue">36 agents</output></div><input id="agentCount" type="range" min="12" max="72" value="36" step="4" /><div class="range-ends"><span>12</span><span>72</span></div></div>
-            <div class="control-group"><div class="control-heading"><label for="activityHeterogeneity">Activity inequality</label><output id="activityValue">55%</output></div><input id="activityHeterogeneity" type="range" min="0" max="100" value="55" /><div class="range-ends"><span>Uniform</span><span>Unequal</span></div></div>
-            <div class="control-group"><div class="control-heading"><label for="spendPropensity">Spending propensity</label><output id="spendValue">24%</output></div><input id="spendPropensity" type="range" min="5" max="65" value="24" /><div class="range-ends"><span>Conservative</span><span>Generous</span></div></div>
-            <div class="control-note"><span class="note-symbol">i</span><p>This is an illustrative toy model included to make agent-based ideas explorable. It is not an empirical estimate or a result from my research.</p></div>
-            <div class="lab-buttons"><button class="button button-primary run-button" id="runButton" type="button"><span class="play-icon">▶</span> Run experiment</button><button class="button button-quiet" id="resetButton" type="button">↺ Reset</button></div>
-            <div class="speed-control"><span>SPEED</span><button class="speed-option active" data-speed="1" type="button">1×</button><button class="speed-option" data-speed="4" type="button">4×</button><button class="speed-option" data-speed="12" type="button">12×</button></div>
-          </aside>
-          <div class="lab-main">
-            <div class="simulation-panel"><div class="panel-topline"><span>01 / TRANSACTION NETWORK</span><span class="panel-live"><i></i> LIVE VIEW</span></div><div class="network-wrap"><canvas id="networkCanvas" aria-label="Simulation network graph"></canvas><div class="network-overlay"><span>TRANSFER FLOW</span><span>NODE SIZE ∝ HOLDINGS</span></div></div><div class="network-legend"><span><i class="legend-node legend-small"></i> Low holdings</span><span><i class="legend-node legend-large"></i> High holdings</span><span><i class="legend-line"></i> Recent transfer</span></div></div>
-            <div class="metrics-grid">
-              <div class="metric-card"><span class="metric-label">TOTAL TRANSFERS</span><strong id="metricTransactions">000</strong><span class="metric-foot">events observed</span></div>
-              <div class="metric-card"><span class="metric-label">BALANCE INEQUALITY</span><strong id="metricGini">0.00</strong><span class="metric-foot">Gini coefficient</span></div>
-              <div class="metric-card"><span class="metric-label">MEAN VELOCITY PROXY</span><strong id="metricVelocity">0.00</strong><span class="metric-foot">outflow / mean balance / time</span></div>
+    <!-- RESEARCH EXPERIENCE -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="page-shell">
+        <div class="section-heading reveal">
+          <div><p class="section-kicker">02 / LEARNING THROUGH INVESTIGATION</p><h2 id="experience-title">Research experience<span class="accent-dot">.</span></h2></div>
+          <p class="section-lead">Research and course projects through which I have explored mathematical, statistical and computational approaches.</p>
+        </div>
+
+        <div class="experience-list">
+          <article class="experience-card reveal">
+            <div class="experience-date"><span>Aug — Nov</span><strong>2026</strong><i>01</i></div>
+            <div class="experience-content">
+              <div class="experience-topline"><span class="type-pill pill-green">SEMESTER PROJECT</span><span class="supervisor">Dr. Abhijit Chakraborty · IISER Tirupati</span></div>
+              <h3>Spectral Analysis of Influence Networks of Cryptocurrencies</h3>
+              <p>Conducted spectral analysis of non-Hermitian Granger-causal adjacency matrices of cryptocurrencies.</p>
+              <div class="tag-row"><span>Spectral analysis</span><span>Network science</span><span>Cryptocurrency markets</span></div>
+              <a class="report-link" href="mailto:shubhangam_20231158@students.iisertirupati.ac.in?subject=Request%20for%20project%20report%20%E2%80%94%20Spectral%20Analysis%20of%20Influence%20Networks">Request project report <span>↗</span></a>
             </div>
-            <div class="distribution-panel"><div class="panel-topline"><span>02 / AGENT-LEVEL VELOCITY</span><span class="panel-muted">ILLUSTRATIVE DISTRIBUTION</span></div><canvas id="velocityCanvas" aria-label="Bar chart of agent velocity proxy"></canvas><div class="chart-axis"><span>LOWER ACTIVITY</span><span>AGENTS ORDERED BY VELOCITY →</span><span>HIGHER ACTIVITY</span></div></div>
-            <div class="event-panel"><div class="panel-topline"><span>03 / EVENT TRACE</span><span class="panel-muted">MOST RECENT TRANSFERS</span></div><div id="eventLog" class="event-log"><div class="empty-event">Awaiting first transaction<span>Run the experiment to generate activity.</span></div></div></div>
+          </article>
+
+          <article class="experience-card reveal">
+            <div class="experience-date"><span>Sep — Nov</span><strong>2026</strong><i>02</i></div>
+            <div class="experience-content">
+              <div class="experience-topline"><span class="type-pill">COURSE PROJECT</span><span class="supervisor">Dr. Prajakta Bedkar · IISER Tirupati</span></div>
+              <h3>Numerical Linear Algebra: Fast Solution Algorithms for Structured Linear Systems</h3>
+              <p>Explored fast solution algorithms for structured linear systems arising from tree graph matrices.</p>
+              <div class="tag-row"><span>Numerical linear algebra</span><span>Tree graph matrices</span><span>Algorithms</span></div>
+              <a class="report-link" href="mailto:shubhangam_20231158@students.iisertirupati.ac.in?subject=Request%20for%20project%20report%20%E2%80%94%20Structured%20Linear%20Systems">Request project report <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="experience-card reveal">
+            <div class="experience-date"><span>Aug — Nov</span><strong>2026</strong><i>03</i></div>
+            <div class="experience-content">
+              <div class="experience-topline"><span class="type-pill">COURSE PROJECT</span><span class="supervisor">Dr. Debashish Koner · IIT Hyderabad</span></div>
+              <h3>Machine Learning for Banknote Authentication</h3>
+              <p>A comparative study of classification algorithms for the banknote authentication problem.</p>
+              <div class="tag-row"><span>Machine learning</span><span>Classification</span><span>Comparative analysis</span></div>
+              <a class="report-link" href="mailto:shubhangam_20231158@students.iisertirupati.ac.in?subject=Request%20for%20project%20report%20%E2%80%94%20Banknote%20Authentication">Request project report <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="experience-card reveal">
+            <div class="experience-date"><span>May — Jul</span><strong>2026</strong><i>04</i></div>
+            <div class="experience-content">
+              <div class="experience-topline"><span class="type-pill pill-green">RESEARCH PROJECT</span><span class="supervisor">Prof. G. Ambika · IISER Thiruvananthapuram</span></div>
+              <h3>Comprehensive Nonlinear Dynamical Analysis of Arabian Sea Surface Temperature (1870–2026)</h3>
+              <p>Worked on time-series analysis and data preprocessing, phase-space reconstruction using Takens’ theorem, and statistical modelling.</p>
+              <div class="tag-row"><span>Nonlinear dynamics</span><span>Time-series analysis</span><span>Climate data</span></div>
+              <a class="report-link" href="mailto:shubhangam_20231158@students.iisertirupati.ac.in?subject=Request%20for%20project%20report%20%E2%80%94%20Arabian%20Sea%20SST">Request project report <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="experience-card reveal">
+            <div class="experience-date"><span>May — Dec</span><strong>2025</strong><i>05</i></div>
+            <div class="experience-content">
+              <div class="experience-topline"><span class="type-pill pill-gold">RESEARCH PROJECT</span><span class="supervisor">Dr. Abhijit Chakraborty · IISER Tirupati</span></div>
+              <h3>Time-Dependent Weighted Directed Networks of Cryptocurrency Interaction from High-Frequency Returns</h3>
+              <p>Constructed time-dependent weighted directed networks using Granger-causality relationships between high-frequency cryptocurrency returns. Analysed nodal strengths, temporal changes in influential assets and network robustness.</p>
+              <div class="tag-row"><span>Financial time series</span><span>Granger causality</span><span>Weighted networks</span></div>
+              <a class="report-link" href="https://arxiv.org/abs/2606.25466" target="_blank" rel="noopener">View related research paper <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="section-footnote reveal"><span>NOTE</span> Project reports that are not intended for open publication are not hosted here. The request links above let interested readers contact me; access-controlled report links can be added later if appropriate.</p>
+      </div>
+    </section>
+
+    <!-- RESEARCH OUTPUT / PAPER -->
+    <section class="section page-shell" id="paper" aria-labelledby="paper-title">
+      <div class="section-heading reveal">
+        <div><p class="section-kicker">03 / RESEARCH ACCOMPLISHMENTS</p><h2 id="paper-title">Research paper<span class="accent-dot">.</span></h2></div>
+        <p class="section-lead">A research contribution from my work on evolving cryptocurrency interaction networks. The paper is one part of a broader academic journey.</p>
+      </div>
+
+      <article class="paper-card reveal">
+        <div class="paper-status"><span class="status-star">✳</span> ACCEPTED FOR PUBLICATION · 2026</div>
+        <div class="paper-body">
+          <p class="paper-label">JOURNAL OF THE PHYSICAL SOCIETY OF JAPAN CONFERENCE PROCEEDINGS</p>
+          <h3>Time-dependent weighted directed networks of cryptocurrency interaction from high-frequency returns</h3>
+          <p class="paper-authors"><strong>Shubhangam Shukla</strong>, Mahesh Peyyala and Abhijit Chakraborty</p>
+          <p class="paper-summary">The study uses one-minute cryptocurrency return data to build weekly directed, weighted networks from statistically significant Granger-causal relationships. It examines the distribution of returns and network measures, the relationship between incoming and outgoing influence, and how the ranking of influential assets changes over time.</p>
+          <div class="paper-actions">
+            <a class="button button-gold" href="https://arxiv.org/abs/2606.25466" target="_blank" rel="noopener">Read the paper <span>↗</span></a>
+            <a class="button button-quiet" href="https://arxiv.org/pdf/2606.25466" target="_blank" rel="noopener">Open PDF <span>↗</span></a>
           </div>
         </div>
-        <div class="lab-footer"><span>MODEL: RANDOM MATCHING / HETEROGENEOUS ACTIVITY</span><span>SYNTHETIC DATA · NO REAL MONEY</span><span id="seedLabel">SEED: LOCAL</span></div>
-      </div>
-      <p class="lab-explainer"><span class="explainer-mark">↳</span> <strong>How to explore:</strong> Change one parameter at a time. Watch how transfer activity, balances and the displayed velocity proxy respond. The output depends on the assumptions built into this small model.</p>
-    </section>
+        <div class="paper-side"><span class="side-number">01</span><span class="side-caption">RESEARCH<br/>OUTPUT</span><span class="side-symbol">↗</span></div>
+      </article>
 
-    <section class="work-section" id="work">
-      <div class="section-shell">
-        <div class="section-heading"><div><div class="eyebrow">02 / RESEARCH & PROJECTS</div><h2>Selected <em>work.</em></h2></div><p class="section-deck">Projects across network science, financial time series and nonlinear dynamics. I am interested in how mathematical structure can help us understand evolving real-world systems.</p></div>
-        <div class="project-grid">
-          <article class="project-card project-featured"><div class="project-art art-network"><div class="art-grid"></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-core"></div><span class="art-coordinate">PAPER / 2026</span><span class="art-tag">ACCEPTED · ARXIV</span></div><div class="project-meta"><span>01 — NETWORK SCIENCE / FINANCE</span><span>PUBLICATION</span></div><h3>Time-Dependent Cryptocurrency Interaction Networks</h3><p>Co-authored research constructing time-dependent weighted directed networks from statistically significant Granger-causal relationships between high-frequency cryptocurrency returns. The paper was accepted for publication in the Japan Physical Society Conference Proceedings.</p><a href="https://arxiv.org/abs/2606.25466" class="project-link" target="_blank" rel="noreferrer">Read the paper on arXiv <span>↗</span></a></article>
-          <article class="project-card"><div class="project-art art-placeholder"><span class="placeholder-bracket">[ 02 ]</span><span class="placeholder-title">SPECTRAL<br/>STRUCTURE<span>.</span></span><span class="placeholder-foot">SEMESTER PROJECT / 2026</span></div><div class="project-meta"><span>02 — SPECTRAL ANALYSIS</span><span>SEMESTER PROJECT</span></div><h3>Influence Networks of Cryptocurrencies</h3><p>Spectral analysis of non-Hermitian Granger-causal adjacency matrices of cryptocurrencies. Semester project at IISER Tirupati with Dr. Abhijit Chakraborty (Aug–Nov 2026).</p><a href="#research" class="project-link">Research context <span>↘</span></a></article>
-          <article class="project-card"><div class="project-art art-code"><div class="code-lines"><i>reconstruct</i>(state);<br/>estimate.<i>dynamics</i>();<br/><span>→</span> climate patterns<br/><span class="code-cursor"></span></div><span class="code-side-label">TIME SERIES → DYNAMICS</span></div><div class="project-meta"><span>03 — NONLINEAR DYNAMICS</span><span>SUMMER PROJECT</span></div><h3>Arabian Sea Surface Temperature (1870–2026)</h3><p>Comprehensive nonlinear dynamical analysis involving time-series preprocessing, phase-space reconstruction using Takens' theorem and statistical modelling. May–July 2026.</p><a href="#research" class="project-link">Research context <span>↘</span></a></article>
+      <div class="figure-heading reveal"><div><p class="section-kicker">VISUAL RESULTS</p><h3>Selected figures from the paper<span class="accent-dot">.</span></h3></div><p>Original figures from the arXiv version of the paper. Select a figure to view it at full size.</p></div>
+      <div class="figures-grid">
+        <figure class="figure-card figure-wide reveal">
+          <a class="figure-image" href="https://arxiv.org/html/2606.25466v3/Fig5.png" target="_blank" rel="noopener" aria-label="Open Figure 5 at full size"><img src="https://arxiv.org/html/2606.25466v3/Fig5.png" alt="Figure 5 from the paper: quarterly ranking of cryptocurrencies by average out-strength from 2020 to 2025." loading="lazy"></a>
+          <figcaption><span class="figure-number">FIGURE 05</span><strong>How influence rankings change over time</strong><span>Quarterly cryptocurrency rankings by average out-strength, 2020–2025. The ranking paths show persistence for some assets and turnover among others.</span></figcaption>
+        </figure>
+        <figure class="figure-card reveal">
+          <a class="figure-image" href="https://arxiv.org/html/2606.25466v3/Fig3.png" target="_blank" rel="noopener" aria-label="Open Figure 3 at full size"><img src="https://arxiv.org/html/2606.25466v3/Fig3.png" alt="Figure 3 from the paper: complementary cumulative distributions of link weights, nodal out-strength and nodal in-strength." loading="lazy"></a>
+          <figcaption><span class="figure-number">FIGURE 03</span><strong>Distributions of network measures</strong><span>Complementary cumulative distributions of link weights, nodal out-strength and nodal in-strength for a representative week.</span></figcaption>
+        </figure>
+        <figure class="figure-card reveal">
+          <a class="figure-image" href="https://arxiv.org/html/2606.25466v3/Fig4.png" target="_blank" rel="noopener" aria-label="Open Figure 4 at full size"><img src="https://arxiv.org/html/2606.25466v3/Fig4.png" alt="Figure 4 from the paper: scatter plot of nodal out-strength against in-strength with a power-law fit." loading="lazy"></a>
+          <figcaption><span class="figure-number">FIGURE 04</span><strong>Incoming and outgoing influence</strong><span>Out-strength versus in-strength across network nodes, with a fitted sublinear scaling relationship.</span></figcaption>
+        </figure>
+      </div>
+      <p class="figure-attribution reveal">Figures reproduced from Shukla, Peyyala &amp; Chakraborty, arXiv:2606.25466v3 (2026), under the paper’s CC BY 4.0 licence. <a href="https://arxiv.org/abs/2606.25466" target="_blank" rel="noopener">Source and full paper ↗</a></p>
+
+      <div class="talks-block" id="presentations">
+        <div class="section-heading compact-heading reveal">
+          <div><p class="section-kicker">04 / SHARING RESEARCH</p><h2>Presentations<span class="accent-dot">.</span></h2></div>
+          <p class="section-lead">Research talks and conference contributions.</p>
         </div>
-        <div class="additional-work"><div class="additional-work-heading"><span>ADDITIONAL COURSE PROJECTS</span><span>2026</span></div><div class="additional-work-grid"><div><strong>Fast Solution Algorithms for Structured Linear Systems</strong><p>Numerical linear algebra course project focused on tree graph matrices.</p></div><div><strong>Machine Learning for Banknote Authentication</strong><p>Comparative study of classification algorithms.</p></div></div></div>
+        <div class="talk-list">
+          <article class="talk-row reveal"><time datetime="2026-10-31">31 OCT 2026</time><div><h3>Physics Day 2026</h3><p>Research talk: <em>Influence Dynamics in Cryptocurrency Networks</em> (ongoing work).</p></div><span class="talk-place">IISER Tirupati</span><span class="talk-arrow">↗</span></article>
+          <article class="talk-row reveal"><time datetime="2026-07-07">7–10 JUL 2026</time><div><h3>Conference on Nonlinear Systems and Dynamics (CNSD-2026)</h3><p>Poster presentation.</p></div><span class="talk-place">IISER Thiruvananthapuram</span><span class="talk-arrow">↗</span></article>
+          <article class="talk-row reveal"><time datetime="2025-12-03">3–5 DEC 2025</time><div><h3>Blockchain Kaigi 2025</h3><p>Oral talk.</p></div><span class="talk-place">IIT Bombay</span><span class="talk-arrow">↗</span></article>
+        </div>
+        <p class="section-footnote reveal"><span>DOCUMENTS</span> Presentation posters and certificates can be linked here once you provide the files you wish to share publicly.</p>
       </div>
     </section>
 
-    <section class="research-section section-shell" id="research">
-      <div class="section-heading"><div><div class="eyebrow">03 / QUESTIONS & METHODS</div><h2>Research <em>interests.</em></h2></div><p class="section-deck">I am drawn to systems whose behaviour emerges from many interacting parts, and to mathematical tools that help describe how those systems change over time.</p></div>
-      <div class="research-layout"><div class="research-lead"><div class="research-index">AREAS I AM EXPLORING / 001</div><h3>Finding structure in <em>complex systems.</em></h3><p>My interests span applied mathematics, complex systems, econophysics, graph theory and quantitative finance. My project experience has brought these interests into contact with cryptocurrency networks, financial time series and nonlinear climate dynamics.</p><div class="topic-tags"><span>COMPLEX SYSTEMS</span><span>NETWORK SCIENCE</span><span>ECONOPHYSICS</span><span>QUANTITATIVE FINANCE</span><span>TIME SERIES</span><span>NONLINEAR DYNAMICS</span></div></div><div class="research-aside"><div class="aside-item"><span class="aside-number">01</span><div><strong>Networks & influence</strong><p>Directed weighted networks, Granger-causal relationships and spectral analysis.</p></div><span class="aside-arrow">↗</span></div><div class="aside-item"><span class="aside-number">02</span><div><strong>Time series & dynamics</strong><p>Financial time-series analysis, phase-space reconstruction and statistical modelling.</p></div><span class="aside-arrow">↗</span></div><div class="aside-item"><span class="aside-number">03</span><div><strong>Computational methods</strong><p>Python-based data analysis, numerical linear algebra and machine-learning coursework.</p></div><span class="aside-arrow">↗</span></div></div></div>
-    </section>
-    <section class="talks-section section-shell" id="talks">
-      <div class="section-heading"><div><div class="eyebrow">04 / SHARING THE WORK</div><h2>Talks & <em>presentations.</em></h2></div><p class="section-deck">Research is also a conversation: presenting work, receiving questions and learning from other people working on related problems.</p></div>
-      <div class="talks-grid">
-        <article class="talk-card"><span class="talk-date">31 OCT 2026 · IISER TIRUPATI</span><h3>Influence Dynamics in Cryptocurrency Networks</h3><p>Research talk on ongoing work at Physics Day 2026.</p><span class="talk-type">RESEARCH TALK</span></article>
-        <article class="talk-card"><span class="talk-date">7–10 JUL 2026 · IISER THIRUVANANTHAPURAM</span><h3>Conference on Nonlinear Systems and Dynamics</h3><p>Poster presentation at CNSD-2026.</p><span class="talk-type">POSTER PRESENTATION</span></article>
-        <article class="talk-card"><span class="talk-date">3–5 DEC 2025 · IIT BOMBAY</span><h3>Blockchain Kaigi 2025</h3><p>Oral presentation of research on cryptocurrency interaction networks.</p><span class="talk-type">ORAL TALK</span></article>
+    <!-- INTERESTS: equal visual weight for all listed interests. -->
+    <section class="section section-alt" id="interests" aria-labelledby="interests-title">
+      <div class="page-shell">
+        <div class="section-heading reveal">
+          <div><p class="section-kicker">05 / QUESTIONS THAT INTEREST ME</p><h2 id="interests-title">Interests<span class="accent-dot">.</span></h2></div>
+          <p class="section-lead">I do not see these as a ranked list. Each area offers a different way to think about structure, behaviour and change.</p>
+        </div>
+        <div class="interest-grid">
+          <article class="interest-card reveal"><span class="interest-index">01</span><div class="interest-icon">∑</div><h3>Applied Mathematics</h3><p>Using mathematical ideas to formulate, analyse and understand problems arising in other disciplines.</p></article>
+          <article class="interest-card reveal"><span class="interest-index">02</span><div class="interest-icon">⟲</div><h3>Complex Systems</h3><p>Studying how collective patterns and large-scale behaviour emerge from interacting components.</p></article>
+          <article class="interest-card reveal"><span class="interest-index">03</span><div class="interest-icon">⇌</div><h3>Econophysics</h3><p>Exploring economic and financial phenomena using concepts and methods from statistical physics.</p></article>
+          <article class="interest-card reveal"><span class="interest-index">04</span><div class="interest-icon">⌁</div><h3>Quantitative Finance</h3><p>Mathematical and statistical approaches to financial data, dynamics and uncertainty.</p></article>
+          <article class="interest-card reveal"><span class="interest-index">05</span><div class="interest-icon">◎</div><h3>Graph Theory</h3><p>Understanding relationships and structure through vertices, edges and the properties of networks.</p></article>
+          <article class="interest-card reveal"><span class="interest-index">06</span><div class="interest-icon">〽</div><h3>Financial Time-Series Analysis</h3><p>Investigating temporal patterns, dependencies and fluctuations in financial observations.</p></article>
+          <article class="interest-card reveal"><span class="interest-index">07</span><div class="interest-icon">⌘</div><h3>Network Science</h3><p>Analysing the structure, evolution and dynamics of interconnected systems.</p></article>
+          <article class="interest-card reveal"><span class="interest-index">08</span><div class="interest-icon">≈</div><h3>Nonlinear Climate Dynamics</h3><p>Exploring nonlinear behaviour, variability and patterns in climate-related dynamical systems.</p></article>
+        </div>
+
+        <div class="ideas-panel reveal" id="ideas">
+          <div class="ideas-icon">✳</div>
+          <div><p class="section-kicker">A SPACE TO GROW</p><h3>Ideas &amp; possible collaborations<span class="accent-dot">.</span></h3><p>I plan to develop this section into a collection of research questions, early-stage ideas and project directions. I am open to thoughtful discussions and collaborations across the areas above.</p></div>
+          <span class="ideas-status">IN DEVELOPMENT</span>
+        </div>
       </div>
     </section>
 
+    <!-- NON-ACADEMIC ACCOMPLISHMENTS -->
+    <section class="section page-shell" id="beyond" aria-labelledby="beyond-title">
+      <div class="section-heading reveal">
+        <div><p class="section-kicker">06 / BEYOND COURSEWORK</p><h2 id="beyond-title">Achievements &amp; activities<span class="accent-dot">.</span></h2></div>
+        <p class="section-lead">A few experiences outside formal coursework that have been meaningful to me.</p>
+      </div>
+      <div class="achievement-grid">
+        <article class="achievement-card achievement-feature reveal"><span class="achievement-symbol">✳</span><span class="achievement-year">2026</span><h3>Smart India Hackathon</h3><p>Institute Winner and Representative.</p><span class="achievement-type">INNOVATION / TEAMWORK</span></article>
+        <article class="achievement-card reveal"><span class="achievement-symbol">✍</span><span class="achievement-year">2025 &amp; 2026</span><h3>Hindi Poetry Writing Competition</h3><p>Institute Winner in both years.</p><span class="achievement-type">CREATIVE WRITING</span></article>
+        <article class="achievement-card reveal"><span class="achievement-symbol">⌂</span><span class="achievement-year">CORE MEMBER</span><h3>Student communities</h3><p>Core member of The Maths Club and Pacodeah (Tech Club).</p><span class="achievement-type">COMMUNITY</span></article>
+        <article class="achievement-card reveal"><span class="achievement-symbol">✧</span><span class="achievement-year">2023 — PRESENT</span><h3>National Scholarship Portal Scholar</h3><p>Scholar under the National Scholarship Portal (NSP).</p><span class="achievement-type">SCHOLARSHIP</span></article>
+      </div>
+    </section>
 
-    <section class="about-section" id="about"><div class="section-shell about-layout"><div class="about-heading"><div class="eyebrow">05 / THE PERSON BEHIND THE WORK</div><h2>Mathematics as a way to <em>look closer.</em></h2><div class="about-coordinate">EDUCATION / TOOLS / CURIOSITY</div></div><div class="about-copy"><p class="about-statement">I am a mathematics student interested in using computation to study patterns that are difficult to see directly.</p><p>I am pursuing an integrated BS–MS in Mathematics at the Indian Institute of Science Education and Research (IISER) Tirupati. Alongside research projects, I enjoy learning across disciplines and communicating ideas through writing and presentations.</p><div class="about-facts"><div><span>EDUCATION</span><strong>Integrated BS–MS Mathematics · IISER Tirupati</strong></div><div><span>PROGRAMMING</span><strong>Python · NumPy · Pandas · Statsmodels</strong></div><div><span>DATA & METHODS</span><strong>Preprocessing · Time-series analysis · Statistical modelling</strong></div><div><span>ACADEMIC WRITING</span><strong>Literature reviews · Research papers · Project reports</strong></div></div><div class="recognition-block"><div class="additional-work-heading"><span>RECOGNITION & ACTIVITIES</span><span>SELECTED</span></div><ul><li><strong>National Scholarship Portal (NSP) Scholar</strong><span>Dec 2023–present</span></li><li><strong>Institute Winner & Representative, Smart India Hackathon</strong><span>2026</span></li><li><strong>Institute Winner, Hindi Poetry Writing Competition</strong><span>2025 & 2026</span></li><li><strong>Core Member, The Maths Club and Pacodeah (Tech Club)</strong><span>IISER Tirupati</span></li></ul></div></div></div></section>
+    <!-- HOBBIES: only the evidenced creative pursuit is prefilled. -->
+    <section class="section hobbies-section" id="hobbies" aria-labelledby="hobbies-title">
+      <div class="page-shell hobbies-layout">
+        <div class="hobbies-heading reveal"><p class="section-kicker">07 / OUTSIDE THE CLASSROOM</p><h2 id="hobbies-title">A little more<br/><em>human.</em></h2></div>
+        <div class="hobbies-content reveal"><div class="hobby-mark">“</div><h3>Hindi poetry &amp; creative writing</h3><p>Creative writing is one way I engage with language and expression beyond mathematics. My participation in the Hindi Poetry Writing Competition has been recognised with institute-level wins in 2025 and 2026.</p><div class="hobby-note"><span class="note-dot"></span> I’ll add more personal interests and hobbies here as this page grows.</div></div>
+      </div>
+    </section>
 
-    <section class="contact-section section-shell" id="contact"><div class="eyebrow">06 / OPEN CHANNEL</div><h2>Let's discuss<br /><em>good questions.</em></h2><p>For research conversations, academic collaborations or interesting problems worth exploring, feel free to get in touch.</p><a class="contact-email" href="mailto:shubhangam_20231158@students.iisertirupati.ac.in">shubhangam_20231158@students.iisertirupati.ac.in <span>↗</span></a><div class="social-links"><a href="https://github.com/Shubhangam01" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://arxiv.org/abs/2606.25466" target="_blank" rel="noreferrer">ARXIV PAPER ↗</a></div><p class="privacy-note">This site is public. Only publish contact details you are comfortable sharing openly.</p></section>
+    <!-- FULL CV: all academic CV information is readable on-page; no PDF download. -->
+    <section class="section section-alt full-profile-section" id="full-profile" aria-labelledby="full-profile-title">
+      <div class="page-shell">
+        <div class="section-heading reveal">
+          <div><p class="section-kicker">08 / COMPLETE ACADEMIC RECORD</p><h2 id="full-profile-title">Full academic profile<span class="accent-dot">.</span></h2></div>
+          <p class="section-lead">A complete, browser-readable version of the information in my academic CV. No document download is required.</p>
+        </div>
+        <div class="profile-intro-strip reveal"><span class="mini-label">PROFILE</span><p>Fourth-year BS–MS Mathematics student at the Indian Institute of Science Education and Research (IISER), Tirupati, India. My interests include Applied Mathematics, Complex Systems, Econophysics, Quantitative Finance and Graph Theory, with a focus on Financial Time-Series Analysis, Network Science and Nonlinear Climate Dynamics.</p><div class="profile-meta"><span>Hindi — Native</span><span>English — Professional Working Proficiency</span></div></div>
+
+        <div class="profile-block reveal"><div class="profile-block-heading"><span>01</span><h3>Research experience</h3></div>
+          <article class="profile-entry"><div class="profile-entry-date">AUG – NOV 2026</div><div><h4>Spectral Analysis of Influence Networks of Cryptocurrencies</h4><p class="profile-supervisor">Dr. Abhijit Chakraborty · IISER Tirupati</p><p>Semester project. Conducted spectral analysis of non-Hermitian Granger-causal adjacency matrices of cryptocurrencies.</p></div></article>
+          <article class="profile-entry"><div class="profile-entry-date">SEP – NOV 2026</div><div><h4>Numerical Linear Algebra: Fast Solution Algorithms for Structured Linear Systems (Tree Graph Matrices)</h4><p class="profile-supervisor">Dr. Prajakta Bedkar · IISER Tirupati</p><p>Course project.</p></div></article>
+          <article class="profile-entry"><div class="profile-entry-date">AUG – NOV 2026</div><div><h4>Machine Learning for Banknote Authentication: A Comparative Study of Classification Algorithms</h4><p class="profile-supervisor">Dr. Debashish Koner · IIT Hyderabad</p><p>Course project.</p></div></article>
+          <article class="profile-entry"><div class="profile-entry-date">MAY – JUL 2026</div><div><h4>Comprehensive Nonlinear Dynamical Analysis of Arabian Sea Surface Temperature (1870–2026)</h4><p class="profile-supervisor">Prof. G. Ambika · IISER Thiruvananthapuram</p><p>Time-series analysis and data preprocessing; phase-space reconstruction using Takens’ theorem and statistical modelling.</p></div></article>
+          <article class="profile-entry"><div class="profile-entry-date">MAY – DEC 2025</div><div><h4>Time-Dependent Weighted Directed Networks of Cryptocurrency Interaction from High-Frequency Returns</h4><p class="profile-supervisor">Dr. Abhijit Chakraborty · IISER Tirupati</p><p>Constructed time-dependent weighted directed networks using Granger-causality relationships between high-frequency cryptocurrency returns. Analysed nodal strengths, temporal changes in influential assets and network robustness.</p><a href="https://arxiv.org/abs/2606.25466" target="_blank" rel="noopener">Related research paper ↗</a></div></article>
+        </div>
+
+        <div class="profile-two-col">
+          <div class="profile-block reveal"><div class="profile-block-heading"><span>02</span><h3>Education</h3></div>
+            <article class="profile-entry"><div class="profile-entry-date">2023 – PRESENT</div><div><h4>Integrated BS–MS in Mathematics</h4><p>Indian Institute of Science Education and Research (IISER), Tirupati.</p></div></article>
+            <article class="profile-entry"><div class="profile-entry-date">2020 – 2022</div><div><h4>12th Grade</h4><p>Academic Global School, Gorakhpur.</p></div></article>
+            <article class="profile-entry"><div class="profile-entry-date">2019 – 2020</div><div><h4>10th Grade</h4><p>Aatmdeep Vidyalaya, Gorakhpur.</p></div></article>
+          </div>
+          <div class="profile-block reveal"><div class="profile-block-heading"><span>03</span><h3>Publication</h3></div>
+            <article class="profile-entry profile-entry-single"><div class="profile-entry-date">ACCEPTED · 2026</div><div><h4>Time-dependent weighted directed networks of cryptocurrency interaction from high-frequency returns</h4><p>Shubhangam Shukla, Mahesh Peyyala and Abhijit Chakraborty.</p><p>Accepted for publication in the Japan Physical Society Conference Proceedings.</p><a href="https://arxiv.org/abs/2606.25466" target="_blank" rel="noopener">arXiv:2606.25466 ↗</a></div></article>
+          </div>
+        </div>
+
+        <div class="profile-block reveal"><div class="profile-block-heading"><span>04</span><h3>Conference presentations</h3></div>
+          <article class="profile-entry"><div class="profile-entry-date">31 OCT 2026</div><div><h4>Physics Day 2026 · IISER Tirupati</h4><p>Research talk: “Influence Dynamics in Cryptocurrency Networks” (ongoing work).</p></div></article>
+          <article class="profile-entry"><div class="profile-entry-date">7–10 JUL 2026</div><div><h4>Conference on Nonlinear Systems and Dynamics (CNSD-2026)</h4><p>IISER Thiruvananthapuram · Poster presentation.</p></div></article>
+          <article class="profile-entry"><div class="profile-entry-date">3–5 DEC 2025</div><div><h4>Blockchain Kaigi 2025</h4><p>IIT Bombay · Oral talk.</p></div></article>
+        </div>
+
+        <div class="profile-two-col">
+          <div class="profile-block reveal"><div class="profile-block-heading"><span>05</span><h3>Technical skills</h3></div><div class="profile-skill"><h4>Programming</h4><p>Python, NumPy, Pandas and Statsmodels.</p></div><div class="profile-skill"><h4>Data analysis</h4><p>Data preprocessing, time-series analysis, pipeline preparation and statistical optimisation.</p></div><div class="profile-skill"><h4>Academic writing</h4><p>Literature reviews, research papers and project reports.</p></div></div>
+          <div class="profile-block reveal"><div class="profile-block-heading"><span>06</span><h3>Scholarships, awards &amp; activities</h3></div><article class="profile-entry"><div class="profile-entry-date">DEC 2023 – PRESENT</div><div><h4>National Scholarship Portal (NSP) Scholar</h4></div></article><article class="profile-entry"><div class="profile-entry-date">2026</div><div><h4>Institute Winner and Representative, Smart India Hackathon (SIH)</h4></div></article><article class="profile-entry"><div class="profile-entry-date">2025 &amp; 2026</div><div><h4>Institute Winner, Hindi Poetry Writing Competition</h4></div></article><article class="profile-entry"><div class="profile-entry-date">CORE MEMBER</div><div><h4>The Maths Club and Pacodeah (Tech Club)</h4></div></article></div>
+        </div>
+
+        <div class="profile-block reveal"><div class="profile-block-heading"><span>07</span><h3>Relevant academic courses</h3></div><div class="course-columns"><div><h4>Completed</h4><ul class="course-list"><li>Complex Systems</li><li>Network Science</li><li>Cryptography</li><li>Topology</li><li>Complex Analysis</li><li>Real Analysis I &amp; II</li><li>Probability and Statistics</li><li>Calculus</li><li>Abstract Algebra</li><li>Groups and Rings</li><li>Introduction to Galois Theory</li><li>Mathematical Methods in Physics</li><li>Classical Mechanics</li><li>Quantum Mechanics</li></ul></div><div><h4>To be completed before commencement of the thesis</h4><ul class="course-list"><li>Machine Learning</li><li>Statistical Inference</li><li>Ordinary Differential Equations</li><li>Numerical Analysis</li><li>Functional Analysis</li><li>Graph Theory</li><li>Deep Learning</li><li>Mathematical Modelling</li><li>Partial Differential Equations</li><li>Analytic Number Theory</li></ul></div></div></div>
+        <p class="profile-reference-note reveal">Professional references can be provided upon request.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT / CVs -->
+    <section class="section page-shell contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading reveal">
+        <div><p class="section-kicker">08 / CONTACT &amp; DOCUMENTS</p><h2 id="contact-title">Let's connect<span class="accent-dot">.</span></h2></div>
+        <p class="section-lead">For research discussions, academic opportunities, project conversations or just to exchange ideas.</p>
+      </div>
+      <div class="contact-grid reveal">
+        <div class="contact-main">
+          <span class="mini-label">WRITE TO ME</span>
+          <a class="email-link" href="mailto:shubhangam_20231158@students.iisertirupati.ac.in">shubhangam_20231158@students.iisertirupati.ac.in <span>↗</span></a>
+          <div class="social-links"><a href="https://github.com/Shubhangam01" target="_blank" rel="noopener">GitHub <span>↗</span></a><a href="https://arxiv.org/abs/2606.25466" target="_blank" rel="noopener">Research paper on arXiv <span>↗</span></a></div>
+        </div>
+        <div class="cv-panel">
+          <div><span class="mini-label">CURRICULUM VITAE</span><h3>My academic profile</h3><p>Explore the complete CV directly on this website.</p></div>
+          <a class="cv-download" href="#full-profile"><span class="cv-file-icon">CV</span><span><strong>View full academic profile</strong><small>Read all CV sections on this page</small></span><span class="cv-arrow">↓</span></a>
+          <div class="cv-download cv-pending" aria-disabled="true"><span class="cv-file-icon cv-file-muted">PDF</span><span><strong>Europass CV</strong><small>Will be added when ready</small></span><span class="cv-pending-label">LATER</span></div>
+          <p class="cv-privacy">The full academic profile is presented as readable web content. Referee contact details are not published.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer"><a class="wordmark" href="#top"><span class="wordmark-mark"><i></i><i></i><i></i></span><span>OBSERVATORY<span class="wordmark-dot">.</span></span></a><span>MATHEMATICS · NETWORKS · DYNAMICS</span><span>© <span id="currentYear"></span> SHUBHANGAM SHUKLA</span></footer>
+  <footer class="site-footer">
+    <div class="page-shell footer-inner"><a class="footer-brand" href="#top">SHUBHANGAM<span>.</span></a><p>Built with curiosity, care and code.</p><a class="back-top" href="#top">BACK TO TOP ↑</a><span class="footer-year">© <span id="yearNow"></span></span></div>
+  </footer>
 
-  <div class="command-overlay" id="commandOverlay" aria-hidden="true"><div class="command-box" role="dialog" aria-modal="true" aria-label="Site command menu"><div class="command-input-row"><span>⌕</span><input id="commandInput" type="text" placeholder="Where would you like to go?" autocomplete="off"/><kbd>ESC</kbd></div><div class="command-list" id="commandList"><button data-target="#research"><span>01</span> Research interests <kbd>↵</kbd></button><button data-target="#work"><span>02</span> Selected work <kbd>↵</kbd></button><button data-target="#lab"><span>03</span> Open the sandbox <kbd>↵</kbd></button><button data-target="#talks"><span>04</span> Talks & presentations <kbd>↵</kbd></button><button data-target="#about"><span>05</span> About me <kbd>↵</kbd></button><button data-target="#contact"><span>06</span> Contact <kbd>↵</kbd></button></div><div class="command-footer"><span>OBSERVER / NAVIGATION</span><span>↑ ↓ TO NAVIGATE · ENTER TO OPEN</span></div></div></div>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <!-- Quick navigation, available by clicking the key hint or pressing Ctrl/Cmd + K. -->
+  <div class="command-overlay" id="commandOverlay" aria-hidden="true">
+    <div class="command-box" role="dialog" aria-modal="true" aria-labelledby="commandTitle">
+      <div class="command-top"><span id="commandTitle">QUICK NAVIGATION</span><button id="closeCommand" type="button" aria-label="Close quick navigation">ESC</button></div>
+      <input id="commandSearch" type="search" placeholder="Where would you like to go?" autocomplete="off" />
+      <div class="command-options" id="commandOptions">
+        <button data-target="#education" type="button"><span>Education</span><kbd>01</kbd></button>
+        <button data-target="#experience" type="button"><span>Research experience</span><kbd>02</kbd></button>
+        <button data-target="#paper" type="button"><span>Research paper &amp; figures</span><kbd>03</kbd></button>
+        <button data-target="#presentations" type="button"><span>Presentations</span><kbd>04</kbd></button>
+        <button data-target="#interests" type="button"><span>Interests &amp; ideas</span><kbd>05</kbd></button>
+        <button data-target="#beyond" type="button"><span>Achievements</span><kbd>06</kbd></button>
+        <button data-target="#hobbies" type="button"><span>Hobbies</span><kbd>07</kbd></button>
+        <button data-target="#full-profile" type="button"><span>Full academic profile</span><kbd>08</kbd></button>
+        <button data-target="#contact" type="button"><span>Contact</span><kbd>09</kbd></button>
+      </div>
+      <div class="command-foot">↑ ↓ TO NAVIGATE <span>ENTER TO OPEN</span></div>
+    </div>
+  </div>
+
   <script src="app.js"></script>
 </body>
 </html>
