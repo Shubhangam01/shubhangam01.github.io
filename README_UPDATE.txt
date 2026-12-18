@@ -1,40 +1,25 @@
-SHUBHANGAM SHUKLA — WEBSITE UPDATE (16 DECEMBER 2026)
+SHUBHANGAM SHUKLA — WEBSITE REDESIGN (MULTI-PAGE)
 
-WHAT CHANGED
-- Kept the existing homepage, styling, navigation, and embedded portrait intact.
-- Changed the cryptocurrency paper status from ACCEPTED to PUBLISHED.
-- Updated the publication citation to: JPS Conference Proceedings, Vol. 47, Article 014005 (2026).
-- Added the journal article link and DOI 10.7566/JPSCP.47.014005; retained the arXiv version as a secondary link.
-- Added online report-reader links under the matching research projects.
-- Included three project reports:
-  1. numerical-linear-algebra-report.pdf (11 pages)
-  2. banknote-authentication-report.pdf (5 pages)
-  3. arabian-sea-sst-report.pdf (16 pages; Prof. G. Ambika project)
+WHAT'S NEW
+- Separate pages: Home, Research, Publications, Talks, Academics, Achievements, Contact.
+- Clickable cards everywhere: on the homepage they open each page; on the Research, Talks
+  and Achievements pages they open a details panel (a bottom sheet on phones).
+- The Research page has filters (All / Research / Published / Course).
+- Publications page: copy-citation and BibTeX buttons; figures enlarge when tapped.
+- Contact page: a "Request a project report" form that opens a ready-written email.
+- Report viewer redesigned; on iPhone/iPad it reminds readers to open the PDF in a new tab.
+- Automatic dark mode, safe-area support for iPhone notches, and larger scaling for TVs.
+- Portrait is now a separate file (portrait.jpg) instead of being embedded in index.html.
 
-HOW TO UPDATE GITHUB PAGES
-1. Download and extract this ZIP.
-2. Open the existing repository: Shubhangam01/shubhangam01.github.io
-3. Click Add file -> Upload files.
-4. From the extracted folder, select these seven website files together:
-   index.html
-   styles.css
-   app.js
-   report-viewer.html
-   numerical-linear-algebra-report.pdf
-   banknote-authentication-report.pdf
-   arabian-sea-sst-report.pdf
-   (README_UPDATE.txt is only an instruction sheet; it does not need to be uploaded.)
-5. Upload directly into the repository's top level (root). Do not upload the ZIP itself or place the files inside a new folder.
-6. Commit changes to main. Replacing index.html and styles.css is expected.
-7. Open Actions and confirm the latest Pages deployment has a green check.
-8. Visit https://shubhangam01.github.io/ and hard-refresh with Ctrl+Shift+R.
+HOW TO UPDATE GITHUB PAGES (repo: Shubhangam01/shubhangam01.github.io)
+1. Extract this ZIP.
+2. In the repository, Add file -> Upload files, and upload ALL of these to the root:
+   index.html, research.html, publications.html, talks.html, academics.html,
+   achievements.html, contact.html, report-viewer.html, 404.html,
+   styles.css, app.js, portrait.jpg
+3. Keep the three PDFs already in the repo (same names; no need to re-upload):
+   numerical-linear-algebra-report.pdf, banknote-authentication-report.pdf, arabian-sea-sst-report.pdf
+4. Commit to main, wait for the green check under Actions, then hard-refresh
+   https://shubhangam01.github.io/ (Ctrl+Shift+R).
 
-HOW REPORTS OPEN
-The three project entries link to report-viewer.html. It embeds the matching PDF in a reader page and also offers an open-in-new-tab fallback.
-
-PUBLIC ACCESS NOTICE
-GitHub Pages is a public website. These three PDFs are placed in the public repository and can be viewed or downloaded by anyone who has the website or PDF URL. Embedding a PDF does not make it private or prevent saving. Please publish only versions you are authorised to share, especially documents co-authored with others or prepared under a supervisor.
-
-NOTES
-- The homepage photograph is still embedded inside index.html, as in the current live design. No separate photo upload is needed.
-- No Europass CV, General CV download, or other homepage sections were changed.
+NOTE: GitHub Pages is public. Anyone with the link can download the PDFs.
