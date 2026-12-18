@@ -2,89 +2,98 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b100d">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1330">
+  <meta name="description" content="Read a project report by Shubhangam Shukla online.">
+  <meta name="author" content="Shubhangam Shukla">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Project report | Shubhangam Shukla">
+  <meta property="og:description" content="Read a project report by Shubhangam Shukla online.">
+  <meta property="og:image" content="https://shubhangam01.github.io/portrait.jpg">
+  <meta name="format-detection" content="telephone=no">
   <title>Project report | Shubhangam Shukla</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d3a5c'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="portrait.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <style>
-    .reader-main { width:min(1120px, calc(100% - 2 * var(--page-gutter))); margin:0 auto; padding:54px 0 80px; }
-    .reader-kicker { color:var(--green-soft); font:700 11px var(--mono); letter-spacing:.13em; text-transform:uppercase; }
-    .reader-title { color:var(--text); font:400 clamp(30px,4vw,46px)/1.2 var(--serif); margin:14px 0 12px; max-width:900px; }
-    .reader-meta { color:var(--body); font-size:15px; line-height:1.8; margin:0; }
-    .reader-actions { display:flex; flex-wrap:wrap; gap:12px; margin:24px 0 22px; }
-    .reader-frame-wrap { border:1px solid var(--line-strong); border-radius:14px; overflow:hidden; background:#fff; box-shadow:0 18px 50px rgba(0,0,0,.22); }
-    .reader-frame { display:block; width:100%; height:min(82vh,1100px); min-height:660px; border:0; background:#fff; }
-    .reader-fallback { color:var(--muted); font-size:13px; line-height:1.7; margin:14px 0 0; }
-    .reader-fallback a { color:var(--gold-soft); }
-    @media(max-width:640px) { .reader-main { padding-top:34px; } .reader-frame { height:75vh; min-height:540px; } }
-  </style>
 </head>
-<body>
+<body data-page="publications">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html#top" aria-label="Shubhangam Shukla home">SS<span>.</span></a>
-      <span class="header-contact">PROJECT REPORT</span>
-      <a class="header-contact" href="index.html#research">Back to research <span aria-hidden="true">↗</span></a>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Shubhangam Shukla — home">
+        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span class="brand-text"><span class="brand-name">Shubhangam Shukla</span><span class="brand-sub">BS–MS Mathematics · IISER Tirupati</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav"><span class="nav-toggle-bars"></span></button>
+      <nav class="nav" id="siteNav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="talks.html">Talks</a>
+        <a href="academics.html">Academics</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </div>
   </header>
-  <main class="reader-main">
-    <p class="reader-kicker">PROJECT DOCUMENT · READ ONLINE</p>
-    <h1 class="reader-title" id="reportTitle">Project report</h1>
-    <p class="reader-meta" id="reportMeta">Select a report from the research section of the main website.</p>
-    <div class="reader-actions">
-      <a class="button button-primary" id="openPdf" href="#" target="_blank" rel="noopener">Open PDF in a new tab ↗</a>
-      <a class="button button-outline" href="index.html#research">Back to research experience</a>
-    </div>
-    <div class="reader-frame-wrap" id="frameWrap" hidden>
-      <iframe class="reader-frame" id="reportFrame" title="Project report PDF viewer"></iframe>
-    </div>
-    <p class="reader-fallback" id="readerFallback">The PDF is displayed above using your browser's built-in reader. If it does not appear, use “Open PDF in a new tab”.</p>
+
+  <main id="main">
+    <section class="page-hero band">
+      <canvas class="net" data-anim="papers" aria-hidden="true"></canvas><span class="grain" aria-hidden="true"></span>
+      <div class="container"><div class="hero-copy">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="research.html">Research</a><span aria-hidden="true">/</span><span>Report</span></nav>
+        <span class="eyebrow">Project report · read online</span>
+        <h1 id="reportTitle" style="font-size:clamp(1.6rem,4vw,2.5rem)">Project report</h1>
+        <p id="reportMeta">Loading…</p>
+        <div class="btn-row" style="margin-top:1.5rem">
+          <a class="btn btn-primary" id="openPdf" href="#" target="_blank" rel="noopener">Open PDF in new tab <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" id="downloadPdf" href="#">Download PDF</a>
+          <a class="btn btn-ghost" href="research.html">← Back to research</a>
+        </div>
+      </div></div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <p class="note ios-note" style="margin:0 0 1rem">On iPhone and iPad, the embedded viewer may show only the first page. Use <strong>Open PDF in new tab</strong> to read the full report.</p>
+        <div class="viewer" id="viewerWrap" hidden><iframe id="reportFrame" title="Project report PDF"></iframe></div>
+        <p class="note">If the PDF does not appear above, use “Open PDF in new tab”.</p>
+      </div>
+    </section>
+
   </main>
-  <script>
-    (() => {
-      const reports = {
-        numerical: {
-          title: 'Exploiting Matrix Sparsity – A Tree-Specific Direct Solver',
-          meta: 'Numerical Linear Algebra course project · Co-authored by Shashank M. Pandey and Shubhangam Shukla · Supervisor: Dr. Prajakta Bedkar, IISER Tirupati · 11 pages',
-          file: 'numerical-linear-algebra-report.pdf'
-        },
-        banknote: {
-          title: 'Banknote Authentication with Classical Machine Learning',
-          meta: 'Course project · Authors: Shubhangam Shukla, Riddhi Dakhole, Lean Chainani and Pranit Chikte · Supervisor: Dr. Debashish Koner · 5 pages',
-          file: 'banknote-authentication-report.pdf'
-        },
-        climate: {
-          title: 'Comprehensive Nonlinear Dynamical Analysis of Arabian Sea SST (1870–2026)',
-          meta: 'Climate dynamics research project · Supervisor: Prof. G. Ambika, IISER Thiruvananthapuram · 16 pages',
-          file: 'arabian-sea-sst-report.pdf'
-        }
-      };
-      const key = new URLSearchParams(window.location.search).get('doc');
-      const report = reports[key];
-      const title = document.getElementById('reportTitle');
-      const meta = document.getElementById('reportMeta');
-      const frame = document.getElementById('reportFrame');
-      const wrap = document.getElementById('frameWrap');
-      const open = document.getElementById('openPdf');
-      const fallback = document.getElementById('readerFallback');
-      if (!report) {
-        title.textContent = 'Report not found';
-        meta.textContent = 'Please return to the research section and select one of the available project reports.';
-        open.hidden = true;
-        fallback.textContent = 'No report was selected.';
-        return;
-      }
-      document.title = `${report.title} | Shubhangam Shukla`;
-      title.textContent = report.title;
-      meta.textContent = report.meta;
-      frame.src = `${report.file}#view=FitH`;
-      frame.title = `${report.title} PDF`;
-      open.href = report.file;
-      wrap.hidden = false;
-    })();
-  </script>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Shubhangam Shukla</h2>
+          <p style="margin:0">Integrated BS–MS Mathematics, IISER Tirupati, India</p>
+          <a href="mailto:shubhangam_20231158@students.iisertirupati.ac.in" style="word-break:break-all">shubhangam_20231158@students.iisertirupati.ac.in</a>
+        </div>
+        <ul class="footer-links" aria-label="Footer">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="talks.html">Talks</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://github.com/Shubhangam01" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://scholar.google.com/citations?user=3l5v3f4AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom"><span>© <span data-year>2026</span> Shubhangam Shukla</span><span>Curiosity across disciplines. Care in the details.</span></div>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="modalTitle">
+    <div class="modal-head"><h2 id="modalTitle"></h2><button class="modal-close" type="button" aria-label="Close">×</button></div>
+    <div class="modal-body"></div>
+  </dialog>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
